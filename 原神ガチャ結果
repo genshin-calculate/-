@@ -1,0 +1,40 @@
+html
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<style>
+  body { margin:0; background:#141622; display:grid; place-items:center; min-height:100vh; font-family:sans-serif; }
+  .board {
+    width: 1120px; padding: 36px; border-radius: 16px;
+    background: radial-gradient(circle at 50% 20%, #2c3354, #12141f 75%);
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px;
+  }
+  .card {
+    height: 250px; border-radius: 10px; position: relative; overflow: hidden;
+    display: flex; flex-direction: column; justify-content: flex-end; padding: 12px; color: #fff;
+    box-shadow: 0 10px 24px rgba(0,0,0,.45);
+  }
+  .r5 { background: linear-gradient(180deg, #6e5328, #d4a24c 65%, #f5df9e); border: 2px solid #ffe79e; }
+  .r4 { background: linear-gradient(180deg, #3b2d5e, #7c58b8 70%, #c8a8f5); border: 2px solid #d7beff; }
+  .r3 { background: linear-gradient(180deg, #243b55, #3d6fa3 75%, #8ec5fc); }
+  .badge { position:absolute; top:10px; left:10px; background:#d9534f; font-size:11px; font-weight:700; padding:2px 7px; border-radius:4px; }
+  .name { font-weight:700; font-size:16px; text-shadow: 0 2px 6px rgba(0,0,0,.7); }
+  .stars { color:#ffe885; font-size:14px; letter-spacing:2px; }
+</style>
+</head>
+<body>
+  <div class="board">
+    <div class="card r5"><span class="badge">NEW</span><div class="name">アナスターシャ</div><div class="stars">★★★★★</div></div>
+    <div class="card r5"><div class="name">ダニカ</div><div class="stars">★★★★★</div></div>
+    <div class="card r4"><div class="name">星4キャラ</div><div class="stars">★★★★</div></div>
+    <div class="card r3"><div class="name">西風系武器</div><div class="stars">★★★</div></div>
+    <div class="card r3"><div class="name">法器</div><div class="stars">★★★</div></div>
+    <div class="card r4"><div class="name">星4武器</div><div class="stars">★★★★</div></div>
+    <div class="card r3"><div class="name">剣</div><div class="stars">★★★</div></div>
+    <div class="card r3"><div class="name">弓</div><div class="stars">★★★</div></div>
+    <div class="card r3"><div class="name">槍</div><div class="stars">★★★</div></div>
+    <div class="card r3"><div class="name">大剣</div><div class="stars">★★★</div></div>
+  </div>
+</body>
+</html>
